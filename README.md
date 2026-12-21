@@ -1,6 +1,17 @@
 # Tijara-Graph
 
-AML transaction monitoring on IBM's AMLworld benchmark (5.08M transactions), extending to trade-based money laundering for UAE banks. **Work in progress.**
+> **Principle:** AI reads documents and explains cases; deterministic models and thresholds make the decision; a human officer signs off.
+
+## Status
+
+| Component | Designed | Built | Validated |
+|---|---|---|---|
+| Data pipeline + transaction baseline | ✅ | ✅ | ✅ (synthetic benchmark) |
+| Graph features, calibration, alert triage | ✅ | ⏳ | — |
+| Document extraction, agents, regulatory RAG | ✅ | ⏳ | — |
+
+Not used in production by any institution.
+
 
 ## Results so far (transaction-only baseline, 5 seeds)
 
