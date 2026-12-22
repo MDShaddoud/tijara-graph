@@ -26,6 +26,8 @@ Not used in production by any institution.
 - **Account keys:** bank codes differ between files (`010` vs `10`); normalising them took the cross-file match from 0% to 100%.
 - **Class weighting broke the model** (43,623 rows scored ≥ 0.99). It was removed; thresholds are chosen on the validation precision-recall curve.
 
+**Methods and derivations:** [docs/methods.md](docs/methods.md)
+
 ## Stack
 
 Python · PostgreSQL (Docker) · pandas · LightGBM · scikit-learn · MLflow
