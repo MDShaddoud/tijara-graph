@@ -1,19 +1,23 @@
 # Tijara-Graph
 
-> **Principle:** AI reads documents and explains cases; deterministic models and thresholds make the decision; a human officer signs off.
-
 ![CI](https://github.com/MDShaddoud/tijara-graph/actions/workflows/ci.yml/badge.svg)
+
+**Principle:** AI reads documents and explains cases; deterministic models and thresholds make the decision; a human officer signs off.
 
 ## Status
 
 | Component | Designed | Built | Validated |
 |---|---|---|---|
-| Data pipeline + transaction baseline | ✅ | ✅ | ✅ (synthetic benchmark) |
-| Graph features, calibration, alert triage | ✅ | ⏳ | — |
-| Document extraction, agents, regulatory RAG | ✅ | ⏳ | — |
+| Data load, canonical account keys | ✅ | ✅ | ✅ row counts, 100% key match |
+| Baseline LightGBM | ✅ | ✅ | ✅ 5 seeds, standard and clean protocol |
+| FastAPI service, tests, CI | ✅ | ✅ | ✅ 5 tests run on every push |
+| Azure Container Apps deployment | ✅ | ✅ | ✅ live health check |
+| Graph features (fan-in/out, cycles, PageRank) | ✅ | ⏳ | — |
+| Calibration and cost-based thresholds | ✅ | — | — |
+| LLM case explanation with a verifier | ✅ | — | — |
+| Trade-based money laundering extension | ✅ | — | — |
 
-Not used in production by any institution.
-
+Research prototype on synthetic data. Not used in production by any institution.
 
 ## Results so far (transaction-only baseline, 5 seeds)
 

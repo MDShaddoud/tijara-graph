@@ -24,3 +24,8 @@ def test_info_has_exactly_the_declared_fields():
 def test_unknown_route_returns_404():
     response = client.get("/does-not-exist")
     assert response.status_code == 404
+
+def test_post_to_health_is_rejected():
+    response = client.post("/health")
+    assert response.status_code == 405
+    assert response.json() == {"detail": "Method Not Allowed"}
