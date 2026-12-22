@@ -14,3 +14,13 @@ def test_info_reports_version():
     response = client.get("/info")
     assert response.status_code == 200
     assert response.json()["version"] == "0.1.0"
+
+
+def test_info_has_exactly_the_declared_fields():
+    body = client.get("/info").json()
+    assert set(body) == {"service", "version", "stage", "principle"}
+
+
+def test_unknown_route_returns_404():
+    response = client.get("/does-not-exist")
+    assert response.status_code == 404
