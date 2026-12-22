@@ -2,6 +2,8 @@
 
 > **Principle:** AI reads documents and explains cases; deterministic models and thresholds make the decision; a human officer signs off.
 
+![CI](https://github.com/MDShaddoud/tijara-graph/actions/workflows/ci.yml/badge.svg)
+
 ## Status
 
 | Component | Designed | Built | Validated |
