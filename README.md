@@ -20,6 +20,13 @@ Not used in production by any institution.
 | Standard protocol (60/20/20 time split) | 18.3 ± 1.1 | 9.6 |
 | Clean (tail artefact removed) | 11.6 ± 1.1 | 5.0 |
 
+## Live API
+
+Deployed on Azure Container Apps (UAE North), scale-to-zero, so the first request after idle can take a few seconds.
+
+- Health: https://tijara-api.jollywater-590fdc3b.uaenorth.azurecontainerapps.io/health
+- Interactive docs: https://tijara-api.jollywater-590fdc3b.uaenorth.azurecontainerapps.io/docs
+
 ## Key findings
 
 - **Tail artefact:** after 10 Sep, normal activity stops and 59% of the remaining 1,108 transactions are laundering. It inflates F1 by about 58%, so both numbers are reported.
